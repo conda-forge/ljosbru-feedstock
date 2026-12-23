@@ -14,6 +14,8 @@ channel_targets:
 - conda-forge main
 docker_image:
 - quay.io/condaforge/linux-anvil-aarch64:alma10
+libgbm:
+- '1.1'
 libxcb:
 - '1'
 rust_compiler:
